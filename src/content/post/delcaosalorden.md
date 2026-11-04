@@ -1,5 +1,5 @@
 ---
-publishDate: 2023-10-14T00:00:00Z
+publishDate: 2023-09-14T00:00:00Z
 title: Del Caos al Orden
 description: Un experimento donde un grupo de estudiantes canta simultáneamente canciones diferentes, generando inicialmente caos, pero luego sincronizándose en un coro armonioso, explora este y varios fenómenos de los sistemas autoorganizados... 👩‍🔬
 excerpt: Un experimento donde un grupo de estudiantes canta simultáneamente canciones diferentes, generando inicialmente caos, pero luego sincronizándose en un coro armonioso, explora este y varios fenómenos de los sistemas autoorganizados... 👩‍🔬
